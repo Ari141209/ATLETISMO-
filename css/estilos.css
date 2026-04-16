@@ -1,0 +1,14 @@
+h1 {
+  border-style: none;
+  border-color: white;
+  font-family: Berlin Sans FB;
+  font-size: 2.5em;
+  color: red;
+  background-position:  center center;
+  list-style-image: url(../img/El_mejor_atletismo_del_mundo,_en_la_pista_cubierta_municipal_de_Gallur_09.jpg);
+}
+body {
+  font-family: berlin sans fb;
+  font-size: 1.1em;
+  background-color: #cde7ff;
+}
